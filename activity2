@@ -1,0 +1,30 @@
+<html>
+
+<head>
+
+<title>
+
+Bootstrap Typography example
+
+</title>
+
+<link rel="stylesheet" href=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+
+<script src=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+
+</script>
+
+</head>
+<body>
+    <div class="container">
+        <h2>spinners</h2>
+        <p>to create a spinners,usethe<code> spinner-border</code> class:</p>
+        <div class="spinne-border">
+        </div>
+    </body>
+    </html>
